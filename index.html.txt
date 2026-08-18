@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ma première page</title>
+  <style>
+    body { font-family: Arial; background-color: #f0f0f0; }
+    h1 { color: darkgreen; }
+  </style>
+</head>
+<body>
+  <h1>Bienvenue sur mon site</h1>
+  <p>Ceci est ma première page web 🎉</p>
+  <button onclick="alert('Tu as cliqué !')">Clique-moi</button>
+</body>
+</html>
